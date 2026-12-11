@@ -440,3 +440,38 @@
   height: 175px !important;
   transform: scale(1.22) !important;
 }
+
+.blueyog-cover,
+.blueadmin-cover {
+  height: 245px !important;
+  min-height: 245px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important;
+  position: relative !important;
+}
+
+.project-grid .project-card .blueyog-cover > img,
+.project-grid .project-card .blueadmin-cover > img {
+  position: relative !important;
+  width: auto !important;
+  height: 170px !important;
+  max-width: none !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  object-fit: contain !important;
+  transform-origin: center center !important;
+}
+
+/* Ajuste para que el "by" de Administración tenga el mismo tamaño que el de BlueYog */
+.project-grid .project-card .blueadmin-cover > img {
+  transform: translateY(10px) scale(1.45) !important;
+}
