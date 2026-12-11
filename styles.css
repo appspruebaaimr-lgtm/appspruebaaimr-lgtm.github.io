@@ -403,35 +403,37 @@
 }
 
 /* ==========================================
-   AJUSTE DEFINITIVO: LOGOS BLUEYOG
-   MISMO TAMAÑO Y PROPORCIONES
+   BLUEYOG - IGUALAR TAMAÑO VISUAL DE LOGOS
    ========================================== */
 
 .blueyog-cover,
 .blueadmin-cover {
-    height: 245px;
-    min-height: 245px;
+    height: 245px !important;
+    min-height: 245px !important;
     padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
     overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
 }
 
+/* Tamaño idéntico para ambos archivos */
 .blueyog-cover > img,
 .blueadmin-cover > img {
-    display: block;
-    width: 75% !important;
-    height: 75% !important;
-    max-width: 75% !important;
-    max-height: 75% !important;
+    display: block !important;
+    width: 180px !important;
+    height: 180px !important;
+    max-width: 180px !important;
+    max-height: 180px !important;
+    min-width: 180px !important;
+    min-height: 180px !important;
     padding: 0 !important;
     margin: 0 !important;
     object-fit: contain !important;
-    object-position: center;
-    position: relative;
-    inset: auto;
-    border: 0;
+    object-position: center !important;
+    position: relative !important;
+    inset: auto !important;
+    border: none !important;
     border-radius: 0 !important;
     box-shadow: none !important;
 }
