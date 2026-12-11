@@ -85,3 +85,284 @@
     position: absolute;
     inset: 0;
 }
+
+
+/* ==========================================
+   BLUEYOG - REDISEÑO DE GALERÍA Y CIERRE
+   ========================================== */
+
+/* GALERÍA: dos imágenes por fila */
+
+.case-gallery {
+    padding-top: 90px;
+    padding-bottom: 100px;
+}
+
+.case-gallery .section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.case-gallery .section-heading .eyebrow {
+    justify-content: center;
+}
+
+.case-gallery .section-heading h2 {
+    font-size: clamp(36px, 4vw, 52px);
+    line-height: 1.15;
+}
+
+.case-feature-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 38px 30px;
+    max-width: 920px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+/* Cada imagen y su descripción */
+
+.case-feature {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.case-device {
+    width: 100%;
+    height: 420px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(145deg, #18243a, #0d121e);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(0,0,0,.22);
+}
+
+.case-device img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 5px;
+}
+
+/* Descripción centrada */
+
+.case-feature figcaption {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px 12px 0;
+}
+
+.case-feature figcaption > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    max-width: 380px;
+}
+
+.case-feature figcaption strong {
+    display: block;
+    font-family: var(--display);
+    font-size: 19px;
+    font-weight: 600;
+    color: #f4f6fb;
+}
+
+.case-feature figcaption small {
+    display: block;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+/* ==========================================
+   INFORMACIÓN DEL PROYECTO
+   ========================================== */
+
+.case-facts {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 45px 30px;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.case-facts > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.case-facts > div:not(:last-child) {
+    border-right: 1px solid var(--line);
+}
+
+.case-facts > div > span {
+    display: block;
+    color: #91a9d7;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .14em;
+}
+
+.case-facts > div > span::after {
+    content: ":";
+}
+
+.case-facts > div > strong {
+    display: block;
+    color: #f4f6fb;
+    font-family: var(--display);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    padding: 0 12px;
+}
+
+/* ==========================================
+   LLAMADO A LA ACCIÓN
+   ========================================== */
+
+.case-contact {
+    padding: 105px 0 115px;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at 50% 55%,
+            rgba(48, 66, 125, .30),
+            transparent 70%
+        );
+    border-top: 1px solid var(--line);
+}
+
+.case-contact .section-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.case-contact .eyebrow {
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.case-contact h2 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: clamp(40px, 5.5vw, 66px);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -.05em;
+    text-align: center;
+}
+
+.case-contact .button {
+    margin-top: 35px;
+    justify-content: center;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media (max-width: 700px) {
+
+    .case-gallery {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .case-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 25px 14px;
+    }
+
+    .case-device {
+        height: 290px;
+        padding: 9px;
+        border-radius: 9px;
+    }
+
+    .case-feature figcaption {
+        padding: 13px 3px 0;
+    }
+
+    .case-feature figcaption strong {
+        font-size: 14px;
+    }
+
+    .case-feature figcaption small {
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .case-facts {
+        padding: 30px 8px;
+        gap: 8px;
+    }
+
+    .case-facts > div {
+        gap: 9px;
+    }
+
+    .case-facts > div > span {
+        font-size: 8px;
+        letter-spacing: .06em;
+    }
+
+    .case-facts > div > strong {
+        font-size: 12px;
+        padding: 0 3px;
+        overflow-wrap: anywhere;
+    }
+
+    .case-contact {
+        padding: 75px 0 85px;
+    }
+
+    .case-contact h2 {
+        font-size: 39px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .case-device {
+        height: 245px;
+        padding: 6px;
+    }
+
+    .case-feature figcaption strong {
+        font-size: 12px;
+    }
+
+    .case-feature figcaption small {
+        font-size: 10px;
+    }
+}
+
