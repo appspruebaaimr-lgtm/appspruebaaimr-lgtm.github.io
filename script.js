@@ -27,7 +27,11 @@ const translations = {
     contactChannelLabel:"CORREO DE CONTACTO",contactPending:"El canal de contacto oficial se publicará próximamente.",
     contactEyebrow:"04 — SIGUIENTE PASO",contactTitle:'Tu próxima idea<br>puede empezar <span class="gradient-text">aquí.</span>',
     contactText:"Cuéntanos qué tienes en mente. Podemos ayudarte a convertirlo en una solución digital.",
-    contactCta:"Iniciar una conversación",footerLine:"Pensamiento claro. Desarrollo con propósito."
+    contactCta:"Iniciar una conversación",
+    footerLine:"Pensamiento claro. Desarrollo con propósito.",
+    blueAdminTitle:"BlueYog Administración",
+    blueAdminMeta:"PLATAFORMA DE VENTA Y ADMINISTRACIÓN",
+    blueAdminDescription:"Plataforma que permite vender productos a los clientes y administrar las ventas, empleados, precios y promociones de todas las sucursales desde un mismo sistema."
   },
   en: {
     navAbout:"About",navWork:"Work",navServices:"Services",navContact:"Contact",
@@ -57,7 +61,11 @@ const translations = {
     contactChannelLabel:"CONTACT EMAIL",contactPending:"Our official contact channel will be published soon.",
     contactEyebrow:"04 — NEXT STEP",contactTitle:'Your next idea<br>could start <span class="gradient-text">here.</span>',
     contactText:"Tell us what you're thinking. We can help turn it into a digital solution.",
-    contactCta:"Start a conversation",footerLine:"Clear thinking. Purposeful development."
+    contactCta:"Start a conversation",
+    footerLine:"Clear thinking. Purposeful development.",
+    blueAdminTitle:"BlueYog Administration",
+    blueAdminMeta:"SALES AND MANAGEMENT PLATFORM",
+    blueAdminDescription:"A platform that allows staff to sell products to customers and manage sales, employees, prices, and promotions across all branches from one system."
   }
 };
 let currentLanguage = "es";
