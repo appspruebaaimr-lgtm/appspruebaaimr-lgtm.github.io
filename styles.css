@@ -47,3 +47,41 @@
 
 /* Restauración del tamaño original del logotipo principal */
 .hero-logo-art{height:470px;display:flex;align-items:center;justify-content:center;overflow:visible}.hero-logo-art img{display:block;width:min(82%,430px);max-height:390px;object-fit:contain;filter:drop-shadow(0 0 42px #526aff35)}
+
+
+/* =========================================
+   BLUEYOG: IMAGEN A TAMAÑO COMPLETO
+   ========================================= */
+
+.blueyog-cover {
+    height: 245px;
+    min-height: 245px;
+    padding: 0 !important;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.blueyog-cover.project-visual-link {
+    padding: 0 !important;
+}
+
+.blueyog-cover > img,
+.blueyog-cover.project-visual-link > img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center;
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    position: absolute;
+    inset: 0;
+}
