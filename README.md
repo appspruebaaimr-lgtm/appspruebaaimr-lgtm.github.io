@@ -37,3 +37,12 @@ El sitio espera estos archivos en `assets/images/` (respetar mayúsculas y minú
 - `Logo QuackTech.png` — logotipo de cabecera y pie.
 
 La galería de BlueYog ya está conectada a esas rutas. Sube o conserva las imágenes en esa ubicación exacta.
+
+
+## Páginas de proyectos
+- `blueyog.html`: caso de estudio de BlueYog con cuatro capturas desde `assets/images/`.
+- `kosto.html`: presentación individual de Kosto.
+- `pasaporte-mex-tizo.html`: presentación individual de Pasaporte Méx-tizo.
+- `project.js`: navegación móvil y selector de idioma de las páginas de proyecto.
+
+Al actualizar GitHub, sube los archivos HTML nuevos y `project.js`, además de reemplazar `index.html` y `styles.css`. Conserva `assets/images/` tal como está.

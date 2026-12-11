@@ -1,0 +1,21 @@
+const project = window.PROJECT_PAGE || {};
+const labels = {
+ es:{navAbout:"Nosotros",navWork:"Proyectos",navServices:"Servicios",navContact:"Contacto",back:"Volver a proyectos",status:"PROYECTO DESARROLLADO",galleryEyebrow:"EXPLORA LA APLICACIÓN",galleryTitle:'Sus principales<br><span class="muted-heading">secciones.</span>',previewEyebrow:"VISIÓN DEL PRODUCTO",previewTitle:'Un producto diseñado<br><span class="muted-heading">para resolver necesidades.</span>',previewText:"La galería visual de este proyecto se incorporará cuando estén listas las capturas oficiales.",factTypeLabel:"TIPO DE PROYECTO",factStackLabel:"TECNOLOGÍAS",factStudioLabel:"ESTUDIO",contactEyebrow:"¿TIENES UN PROYECTO EN MENTE?",contactTitle:'Construyamos algo<br><span class="gradient-text">con propósito.</span>',contactCta:"Hablemos de tu idea",footer:"Pensamiento claro. Desarrollo con propósito."},
+ en:{navAbout:"About",navWork:"Projects",navServices:"Services",navContact:"Contact",back:"Back to projects",status:"PROJECT DEVELOPED",galleryEyebrow:"EXPLORE THE APP",galleryTitle:'Its main<br><span class="muted-heading">sections.</span>',previewEyebrow:"PRODUCT VISION",previewTitle:'A product designed<br><span class="muted-heading">to solve real needs.</span>',previewText:"The visual gallery for this project will be added when official screenshots are ready.",factTypeLabel:"PROJECT TYPE",factStackLabel:"TECHNOLOGIES",factStudioLabel:"STUDIO",contactEyebrow:"HAVE A PROJECT IN MIND?",contactTitle:'Let’s build something<br><span class="gradient-text">purposeful.</span>',contactCta:"Let’s talk about your idea",footer:"Clear thinking. Purposeful development."}
+};
+let lang="es";
+function applyLanguage(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll("[data-project-label]").forEach(el=>{const key=el.dataset.projectLabel;if(labels[lang][key])el.innerHTML=labels[lang][key];});
+ const headline=document.querySelector('[data-project-label="headline"]');const eyebrow=document.querySelector('[data-project-label="eyebrow"]');const description=document.querySelector('[data-project-label="description"]');
+ if(lang==="en"){if(headline)headline.innerHTML=project.headline_en||headline.innerHTML;if(eyebrow)eyebrow.textContent=project.eyebrow_en||eyebrow.textContent;if(description)description.textContent=project.description_en||description.textContent;}
+ else {if(headline)headline.innerHTML=project.headline_es||headline.dataset.es||headline.innerHTML;if(eyebrow)eyebrow.textContent=project.eyebrow_es||eyebrow.dataset.es||eyebrow.textContent;if(description)description.textContent=project.description_es||description.dataset.es||description.textContent;}
+ (project.feature_titles_en||[]).forEach((v,i)=>{const el=document.querySelector(`[data-feature-title="${i}"]`);if(el)el.textContent=lang==="en"?v:project.feature_titles_es[i];});
+ (project.feature_desc_en||[]).forEach((v,i)=>{const el=document.querySelector(`[data-feature-desc="${i}"]`);if(el)el.textContent=lang==="en"?v:project.feature_desc_es[i];});
+ document.querySelector('.language-toggle').textContent=lang==="es"?"EN":"ES";
+}
+const hero=document.querySelector('[data-project-label="headline"]');const eye=document.querySelector('[data-project-label="eyebrow"]');const desc=document.querySelector('[data-project-label="description"]');
+if(hero)project.headline_es=hero.innerHTML;if(eye)project.eyebrow_es=eye.textContent;if(desc)project.description_es=desc.textContent;
+project.feature_titles_es=[...document.querySelectorAll('[data-feature-title]')].map(e=>e.textContent);project.feature_desc_es=[...document.querySelectorAll('[data-feature-desc]')].map(e=>e.textContent);
+document.querySelector('.language-toggle').addEventListener('click',()=>applyLanguage(lang==="es"?"en":"es"));
+document.getElementById('year').textContent=new Date().getFullYear();
+const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.main-nav');toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
