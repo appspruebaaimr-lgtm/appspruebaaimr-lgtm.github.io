@@ -402,32 +402,41 @@
     box-shadow: none !important;
 }
 
-/* Tamaño y encuadre uniforme para logos de BlueYog y BlueYog Administración */
+/* Igualar tamaño real del logotipo "by" en ambas tarjetas */
 .blueyog-cover,
 .blueadmin-cover {
-  height: 245px;
-  min-height: 245px;
-  padding: 0;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  background: radial-gradient(circle at center, #244c7c, #101c31 72%);
+  height: 245px !important;
+  min-height: 245px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #ffffff !important; /* o el fondo que prefieras para ambos */
 }
 
 .blueyog-cover > img,
 .blueadmin-cover > img {
-  position: static;
-  width: auto;
-  height: auto;
-  max-width: 140px;
-  max-height: 140px;
-  padding: 0;
-  margin: 0;
-  object-fit: contain;
-  object-position: center;
-  border: 0;
-  border-radius: 12px;
-  box-shadow: none;
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform-origin: center center;
+}
+
+/* BlueYog (sin texto abajo): tamaño base */
+.blueyog-cover > img {
+  height: 175px !important;
+}
+
+/* BlueYog Administración (con "Administración." abajo): se escala un poco más para que el "by" iguale al de BlueYog */
+.blueadmin-cover > img {
+  height: 175px !important;
+  transform: scale(1.22) !important;
 }
