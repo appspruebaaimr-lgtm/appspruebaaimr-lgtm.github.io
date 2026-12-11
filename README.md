@@ -21,3 +21,10 @@ Sube todos los archivos HTML, CSS y JS a la raíz del repositorio, reemplazando 
 - `assets/images/BlueYog4.jpg`
 
 El selector de idioma guarda la preferencia en el navegador. No requiere backend.
+
+
+## Actualización de contenido
+- La portada de BlueYog en `projects.html` utiliza `assets/logofinal_launcher.png` (coloca el archivo exactamente en esa ruta).
+- La descripción de BlueYog presenta el producto como monedero cashback y sistema de fidelización.
+- La página de servicios es informativa: sus tarjetas no son enlaces ni botones.
+- La página de contacto todavía no envía mensajes. El correo oficial de QuackTech está pendiente de definir; al confirmarlo se puede añadir un enlace `mailto:` o un formulario conectado a un servicio de recepción.
