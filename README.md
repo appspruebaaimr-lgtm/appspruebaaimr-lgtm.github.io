@@ -26,3 +26,14 @@ También puedes usar cualquier otro repositorio y activar Pages; la URL tendrá 
 - No requiere servidor, base de datos ni build.
 - Google Fonts requiere conexión a internet; el sitio conserva tipografía de respaldo si no carga.
 - El formulario de contacto aún no está conectado: el botón abre el cliente de correo mediante `mailto:`.
+
+
+## Imágenes de BlueYog y logotipo
+El sitio espera estos archivos en `assets/images/` (respetar mayúsculas y minúsculas):
+- `Blueyog1.jpg` — menú principal.
+- `BlueYog2.jpg` — pestaña cashback.
+- `BlueYog3.jpg` — pestaña beneficios.
+- `BlueYog4.jpg` — pantalla de sucursales.
+- `Logo QuackTech.png` — logotipo de cabecera y pie.
+
+La galería de BlueYog ya está conectada a esas rutas. Sube o conserva las imágenes en esa ubicación exacta.

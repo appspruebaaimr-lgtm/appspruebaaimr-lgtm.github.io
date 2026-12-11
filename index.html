@@ -15,7 +15,7 @@
   <div class="noise" aria-hidden="true"></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="QuackTech home">
-      <span class="brand-mark">∞</span><span>QUACKTECH<span class="brand-dot">.</span></span>
+      <img class="brand-logo" src="assets/images/Logo%20QuackTech.png" alt="QuackTech"><span>QUACKTECH<span class="brand-dot">.</span></span>
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="main-nav" aria-label="Main navigation">
@@ -85,9 +85,9 @@
         </div>
         <div class="project-grid">
           <article class="project-card project-blue">
-            <div class="project-visual visual-blue">
-              <div class="mock-phone phone-one"><div class="mock-top"></div><div class="mock-logo">blue<span>yog</span></div><div class="mock-pill"></div><div class="mock-lines"></div><div class="mock-nav"></div></div>
-              <div class="visual-caption">LOYALTY / OPERATIONS</div>
+            <div class="project-visual visual-blue blueyog-cover">
+              <img src="assets/images/Blueyog1.jpg" alt="Pantalla principal de la aplicación BlueYog" loading="lazy">
+              <div class="visual-caption">LOYALTY / CUSTOMER EXPERIENCE</div>
               <span class="visual-number">01</span>
             </div>
             <div class="project-info">
@@ -129,6 +129,34 @@
             </div>
           </article>
         </div>
+
+        <section class="case-study blueyog-case" aria-labelledby="blueyog-gallery-title">
+          <div class="case-study-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="blueGalleryEyebrow">BLUEYOG — VISTA DEL PRODUCTO</span></p>
+              <h3 id="blueyog-gallery-title" data-i18n="blueGalleryTitle">Una experiencia conectada<br><span class="muted-heading">en cada pantalla.</span></h3>
+            </div>
+            <p data-i18n="blueGalleryText">Conoce algunas de las secciones principales de la aplicación para clientes.</p>
+          </div>
+          <div class="blueyog-gallery">
+            <figure class="gallery-item">
+              <div class="gallery-device"><img src="assets/images/Blueyog1.jpg" alt="Menú principal de BlueYog" loading="lazy"></div>
+              <figcaption><span>01</span><div><strong data-i18n="blueScreen1">Menú principal</strong><small data-i18n="blueScreen1Desc">Acceso a las funciones principales.</small></div></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="gallery-device"><img src="assets/images/BlueYog2.jpg" alt="Pestaña de cashback de BlueYog" loading="lazy"></div>
+              <figcaption><span>02</span><div><strong data-i18n="blueScreen2">Cashback</strong><small data-i18n="blueScreen2Desc">Consulta de recompensas y saldo.</small></div></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="gallery-device"><img src="assets/images/BlueYog3.jpg" alt="Pestaña de beneficios de BlueYog" loading="lazy"></div>
+              <figcaption><span>03</span><div><strong data-i18n="blueScreen3">Beneficios</strong><small data-i18n="blueScreen3Desc">Promociones y beneficios para clientes.</small></div></figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <div class="gallery-device"><img src="assets/images/BlueYog4.jpg" alt="Pantalla de sucursales de BlueYog" loading="lazy"></div>
+              <figcaption><span>04</span><div><strong data-i18n="blueScreen4">Sucursales</strong><small data-i18n="blueScreen4Desc">Consulta de ubicaciones disponibles.</small></div></figcaption>
+            </figure>
+          </div>
+        </section>
         <p class="portfolio-note" data-i18n="portfolioNote">Las descripciones presentan una vista general. Los detalles y materiales de cada caso pueden ampliarse conforme se publiquen.</p>
       </div>
     </section>
@@ -159,7 +187,7 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home"><span class="brand-mark">∞</span><span>QUACKTECH<span class="brand-dot">.</span></span></a>
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/images/Logo%20QuackTech.png" alt="QuackTech"><span>QUACKTECH<span class="brand-dot">.</span></span></a>
     <p data-i18n="footerLine">Pensamiento claro. Desarrollo con propósito.</p>
     <span>© <span id="year"></span> QUACKTECH</span>
   </footer>
