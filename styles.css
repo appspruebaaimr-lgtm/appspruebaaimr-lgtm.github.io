@@ -401,3 +401,37 @@
     border-radius: 0 !important;
     box-shadow: none !important;
 }
+
+/* ==========================================
+   AJUSTE DEFINITIVO: LOGOS BLUEYOG
+   MISMO TAMAÑO Y PROPORCIONES
+   ========================================== */
+
+.blueyog-cover,
+.blueadmin-cover {
+    height: 245px;
+    min-height: 245px;
+    padding: 0 !important;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blueyog-cover > img,
+.blueadmin-cover > img {
+    display: block;
+    width: 75% !important;
+    height: 75% !important;
+    max-width: 75% !important;
+    max-height: 75% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    object-position: center;
+    position: relative;
+    inset: auto;
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
