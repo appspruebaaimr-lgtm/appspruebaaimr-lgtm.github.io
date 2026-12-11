@@ -366,3 +366,38 @@
     }
 }
 
+
+/* ==========================================
+   BLUEYOG ADMINISTRACIÓN - LOGO DE PROYECTOS
+   ========================================== */
+
+.blueadmin-cover {
+    height: 245px;
+    min-height: 245px;
+    padding: 0 !important;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: radial-gradient(
+        circle at center,
+        #244c7c,
+        #101c31 72%
+    );
+}
+
+.blueadmin-cover > img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    object-fit: contain !important;
+    object-position: center;
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
