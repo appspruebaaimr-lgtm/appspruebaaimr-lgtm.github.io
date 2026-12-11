@@ -44,3 +44,6 @@
 .contact-channel-label{font-size:9px;letter-spacing:.16em;color:#91a9d7;font-weight:700}
 .contact-channel p{color:var(--muted);font-size:13px;margin:8px 0 0}
 @media(max-width:700px){.services-page{padding-top:75px;padding-bottom:85px}.services-cards{grid-template-columns:1fr}.service-card:last-child{grid-column:auto}.service-card{min-height:0;padding:22px 18px}.services-intro{margin-bottom:38px}.services-lead{font-size:13px}}
+
+/* Restauración del tamaño original del logotipo principal */
+.hero-logo-art{height:470px;display:flex;align-items:center;justify-content:center;overflow:visible}.hero-logo-art img{display:block;width:min(82%,430px);max-height:390px;object-fit:contain;filter:drop-shadow(0 0 42px #526aff35)}
