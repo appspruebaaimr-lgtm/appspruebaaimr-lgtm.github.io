@@ -475,3 +475,14 @@
 .project-grid .project-card .blueadmin-cover > img {
   transform: translateY(10px) scale(1.45) !important;
 }
+
+
+/* Kosto: centrar el texto descriptivo bajo el título de la galería */
+.case-gallery .section-heading .heading-aside {
+  margin: 18px auto 0;
+  max-width: 520px;
+  text-align: center;
+}
+
+.contact-email{color:#dce5fa;text-decoration:none;font-size:14px;transition:color .2s}
+.contact-email:hover{color:#8db2ff;text-decoration:underline}
